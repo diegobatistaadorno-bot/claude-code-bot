@@ -1,2 +1,3 @@
 # youtube-to-agent: downloaded transcripts and frames belong to their creators
 yt2agent-work/*/corpus/
+yt2agent-work/*/build/
