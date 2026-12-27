@@ -1,0 +1,21 @@
+{
+  "enabledPlugins": {
+    "youtube-to-agent@youtube-to-agent": true,
+    "last30days@last30days-skill": true
+  },
+  "extraKnownMarketplaces": {
+    "youtube-to-agent": {
+      "source": {
+        "source": "github",
+        "repo": "JensHeitmann/youtube-to-agent"
+      }
+    },
+    "last30days-skill": {
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill",
+        "ref": "v5.1.2"
+      }
+    }
+  }
+}
